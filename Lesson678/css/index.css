@@ -1,0 +1,138 @@
+/* cai dat chung */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.colored-section {
+  background-color: #ff4c68;
+  color: white;
+}
+.white-section {
+  background-color: #fff;
+}
+.container-fluid{
+
+    padding: 3% 15%;
+}
+
+.navbar{
+    padding: 0 0 4.5rem;
+}
+.navbar a{
+    font-weight: bold;
+    font-size: 30px;
+}
+.ml-auto{
+    margin-left: auto;
+}
+.row{
+    display: flex;
+    flex-wrap: wrap;
+    margin-right: -15px;
+    margin-left: -15px;
+
+}
+.big-heading{
+    font-weight: 400;
+    font-size: 3.5rem;
+    text-align: left;
+    letter-spacing: 1.5px;
+}
+/* title */
+.title-image{
+    width: 200px;
+    transform: rotate(25deg);
+    position: absolute;
+    right: 30%
+}
+/* features */
+#features{
+    position: relative;
+    /* uu tien section nay len tren de chong len section khac */
+    z-index: 1;
+}
+.feature-box i{
+    color: #ef8172;
+    font-size: 60px;
+}
+.features-box h3{
+    font-size: 1.5rem;
+}
+.features-box p{
+    color: #8f8f8f;
+    font-family: sans-serif;
+    font-weight: lighter;
+}
+/* testimonial */
+.carousel-item{
+    text-align: center;
+}
+.carousel-item h2 {
+    font-size: 3rem;
+    line-height: 1.5;
+}
+.carousel-item img {
+    width: 10%;
+    border-radius: 50%;
+    margin: 20px;
+}
+#press{
+    padding-bottom: 3%;
+    text-align: center;
+}
+/* pricing */
+#pricing {
+    padding: 100px;
+    text-align: center;
+}
+#pricing h2{
+    font-weight: bold;
+}
+.features-p{
+    color:#8f8f8f;
+    font-family:sans-serif ;
+    font-weight: lighter;
+}
+p {
+    margin-top: 0;
+    margin-bottom: 1rem;
+}
+.pricing-item {
+    padding: 3% 2%;
+}
+.card {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    min-width: 0;
+    word-wrap: break-word;
+    background-color: #fff;
+    background-clip: border-box;
+    border: 1px solid rgba(0, 0, 0, .125);
+    border-radius: .25rem;
+}
+.the-shadow {
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.19), 0 6px 6px rgba(0, 0, 0, 0.25);
+}
+.card-header {
+    padding: .75rem 1.25rem;
+    margin-bottom: 0;
+    background-color: rgba(0, 0, 0, .03);
+    border-bottom: 1px solid rgba(0, 0, 0, .125);
+}
+.card-body {
+    flex: 1 1 auto;
+    padding: 1.25rem;
+}
+#pricing h2 {
+    font-weight: bold;
+}
+.pricing-text {
+    font-size: 4rem;
+    line-height: 1.5;
+}
+.card button {
+    font-weight: bold;
+}
